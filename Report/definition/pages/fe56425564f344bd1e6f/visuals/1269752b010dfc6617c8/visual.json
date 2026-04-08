@@ -1,0 +1,254 @@
+<<<<<<< HEAD
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "1269752b010dfc6617c8",
+  "position": {
+    "x": 428,
+    "y": 184,
+    "z": 9000,
+    "height": 528,
+    "width": 404,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_property_vic"
+                    }
+                  },
+                  "Property": "housing_program"
+                }
+              },
+              "queryRef": "dim_property_vic.housing_program",
+              "nativeQueryRef": "housing_program",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Tenantable Days"
+                }
+              },
+              "queryRef": "_Measures.Tenantable Days",
+              "nativeQueryRef": "Tenantable Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Untenantable Days"
+                }
+              },
+              "queryRef": "_Measures.Untenantable Days",
+              "nativeQueryRef": "Untenantable Days"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Vacancy Days"
+                }
+              },
+              "queryRef": "_Measures.Vacancy Days",
+              "nativeQueryRef": "Vacancy Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Vacancy Count"
+                }
+              },
+              "queryRef": "_Measures.Vacancy Count",
+              "nativeQueryRef": "Vacancy Count"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Tenantable Days"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tenantable vs Untenantable by CAH Program'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": "#1B2A4A"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
+=======
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "1269752b010dfc6617c8",
+  "position": {
+    "x": 344.3569553805774,
+    "y": 396.43044619422568,
+    "z": 9000,
+    "height": 322.51968503937007,
+    "width": 368.72703412073491,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_property_vic"
+                    }
+                  },
+                  "Property": "housing_program"
+                }
+              },
+              "queryRef": "dim_property_vic.housing_program",
+              "nativeQueryRef": "housing_program",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Tenantable Days"
+                }
+              },
+              "queryRef": "_Measures.Tenantable Days",
+              "nativeQueryRef": "Tenantable Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Untenantable Days"
+                }
+              },
+              "queryRef": "_Measures.Untenantable Days",
+              "nativeQueryRef": "Untenantable Days"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Tenantable Days"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
+>>>>>>> 366d9bbe3defe5540bf9fe49fb9a45987dc29695
